@@ -69,3 +69,4 @@ Die erstellten Dateien befinden sich im `dist` Ordner.
 ## Lizenz
 
 Private Nutzung.
+.
