@@ -2,6 +2,10 @@
 
 Eine moderne, offline-fähige Windows-Desktop-Anwendung zur Aufgabenverwaltung, entwickelt mit Electron, React und Shadcn/ui.
 
+## Screenshot
+
+![Work Diary Hauptansicht](screenshots/main-page.png)
+
 ## Features
 
 *   **Daily View:** Organisiere deine Aufgaben in "To Do", "Wait" und "Done" Spalten.
